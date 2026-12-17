@@ -3,3 +3,10 @@
 # Prints "Integer Detected" if value is an integer.
 # Prints "Unknown Type" for any other type.
 
+x='hello'
+if type(x)==str:
+    print("String Detected")
+elif type(x)==int:
+    print("Integer Detected")
+else:
+    print("Unknown Type")
